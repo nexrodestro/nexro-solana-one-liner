@@ -27,3 +27,11 @@ four criteria.
 
 `main.ts` (Node 24) writes the line to `/output/entry.txt`. No network,
 no dependencies, deterministic: two runs produce byte-identical output.
+
+## Verification
+
+Local verification (Node v24.22.1, two runs): `/output/entry.txt` is
+86 chars / 86 bytes, 1 line, valid UTF-8, pure ASCII, no trailing
+newline — inside the 1–200 gate. Both runs produce byte-identical
+output, sha256 `a3e1790465f5924917a45b5243429584d69d4fbd2f2d558e1515d5b921b255c5`.
+(The `MODULE_TYPELESS_PACKAGE_JSON` warning on both runs is harmless.)
